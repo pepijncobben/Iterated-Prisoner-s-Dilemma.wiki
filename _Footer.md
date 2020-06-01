@@ -1,1 +1,0 @@
-footer? I hardly know her
